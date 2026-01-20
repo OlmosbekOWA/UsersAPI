@@ -1,0 +1,21 @@
+{
+  "name": "modulehttp",
+  "version": "1.0.0",
+  "description": "",
+  "repository": {
+    "type": "git",
+    "url": "HTTPMODULE"
+  },
+  "license": "ISC",
+  "author": "OlmosbekOWA",
+  "type": "commonjs",
+  "main": "index.js",
+ "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+
+  "dependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
